@@ -90,6 +90,17 @@ const MARGEM_FRANQUEADO = 0.30;
 const ROYALTIES         = 0.10;
 const IMPOSTO_NF         = 0.065;
 
+const EMAILS_SEM_MINIMO = [
+  'duofitness.ofc@gmail.com',
+  'diegofraga.sindico@gmail.com',
+  'duofitness@gmail.com',
+];
+
+function podeGerarAbaixoMinimo() {
+  const email = (window.userEmail || auth.currentUser?.email || '').toLowerCase();
+  return EMAILS_SEM_MINIMO.includes(email);
+}
+
 const BASE       = 0.002;
 const BONUS      = 0.002;
 
@@ -531,7 +542,7 @@ function atualizar() {
   construirTabelaRef(cont, aptos);
   renderizarDRE(combo, cont, aptos, vApto > 0 && aptos > 0 ? vApto * aptos : 0);
 
-  if (!vApto || aptos === 0) { setVazio(); return; }
+  if (!vApto || vApto <= 0 || aptos <= 0) { setVazio(); return; }
 
   const mensNeg = vApto * aptos;
   const pct = vApto / minApto - 1;
@@ -545,9 +556,11 @@ function atualizar() {
     ? royaltiesAtual * (1 + pctBonus)
     : royaltiesAtual;
   const abaixoDoMinimo = vApto < minApto;
+  const liberadoAbaixoMinimo = podeGerarAbaixoMinimo();
+  const bloqueado = abaixoDoMinimo && !liberadoAbaixoMinimo;
 
-  document.getElementById('btnGerar').disabled = abaixoDoMinimo;
-  document.getElementById('btnGerarPdf').disabled = abaixoDoMinimo;
+  document.getElementById('btnGerar').disabled = bloqueado;
+  document.getElementById('btnGerarPdf').disabled = bloqueado;
 
   const avisoComissao = document.getElementById('avisoComissao');
   if (avisoComissao) {
@@ -572,9 +585,12 @@ function atualizar() {
   }
 
   let statusClass, statusTxt;
-  if (vApto < minApto) {
+  if (bloqueado) {
     statusClass = 'status-bloqueado';
     statusTxt = '❌ BLOQUEADO — Valor abaixo do mínimo para este combo.';
+  } else if (abaixoDoMinimo) {
+    statusClass = 'status-minimo';
+    statusTxt = '⚠ ABAIXO DO MÍNIMO — Geração liberada para seu perfil.';
   } else if (pct < 0.05) {
     statusClass = 'status-minimo';
     statusTxt = '⚠ NO MÍNIMO — Premiação mínima. Tente subir o valor!';
@@ -594,7 +610,7 @@ function atualizar() {
   badge.textContent = statusTxt;
 
   const elPrem = document.getElementById('prevPremiacao');
-  if (vApto < minApto) {
+  if (abaixoDoMinimo) {
     elPrem.textContent = 'R$ 0,00';
     elPrem.className = 'preview-value vermelho';
   } else {
@@ -603,7 +619,7 @@ function atualizar() {
   }
 
   const elBonus = document.getElementById('prevBonus');
-  if (vApto < minApto) {
+  if (abaixoDoMinimo) {
     elBonus.textContent = 'R$ 0,00';
     elBonus.className = 'preview-value vermelho';
   } else {
@@ -614,7 +630,7 @@ function atualizar() {
 
   const elMens = document.getElementById('prevMensTotal');
   elMens.textContent = fmt(mensNeg);
-  elMens.className = 'preview-value ' + (vApto < minApto ? 'vermelho' : 'amarelo');
+  elMens.className = 'preview-value ' + (bloqueado ? 'vermelho' : (abaixoDoMinimo ? 'laranja' : 'amarelo'));
 
   // Validar valor promocional em tempo real
   if (promoOn && mPromoV > 0 && minApto > 0) {
@@ -1284,7 +1300,7 @@ function validarCampos() {
     setErro('valorApto', 'Informe um valor por unidade válido (maior que zero).');
     primeiroInvalido = primeiroInvalido || 'valorApto';
     valido = false;
-  } else {
+  } else if (!podeGerarAbaixoMinimo()) {
     const comboV = document.getElementById('combo').value;
     const contV  = document.getElementById('container').value;
     const minAptoV = Math.round((calcularCascata(comboV, contV === 'SIM').mensalidadeMinima / (aptos || 1)) * 100) / 100;

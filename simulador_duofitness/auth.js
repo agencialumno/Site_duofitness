@@ -203,11 +203,13 @@ function verificarAuth() {
     }
 
     window.userRole = role;
+    window.userEmail = user.email.toLowerCase();
 
     const btnAdmin = document.getElementById('btnAdmin');
     if (btnAdmin) btnAdmin.style.display = role === 'admin' ? 'block' : 'none';
 
     if (typeof window.aplicarPermissoes === 'function') window.aplicarPermissoes(role);
+    if (typeof window.atualizar === 'function') window.atualizar();
   });
 }
 
