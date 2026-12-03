@@ -871,6 +871,13 @@ const EXTRAS_SLIDE_MAP = {
   ELITE: 40,
 };
 
+// templates novos: +8 slides no início (DUO ainda no padrão antigo até atualizar o template)
+const OFFSET_SLIDES = { UNO: 8, DUO: 0, TRIPLE: 8, PRIME: 8, ELITE: 8 };
+Object.keys(SLIDE_MAP).forEach(c =>
+  Object.keys(SLIDE_MAP[c]).forEach(k => { SLIDE_MAP[c][k] += OFFSET_SLIDES[c]; })
+);
+Object.keys(EXTRAS_SLIDE_MAP).forEach(c => { EXTRAS_SLIDE_MAP[c] += OFFSET_SLIDES[c]; });
+
 const VIDEO_URLS = {
   UNO:    'https://youtu.be/sQur_pF8gF8',
   DUO:    'https://youtu.be/2mlN_7UDO38',
@@ -1145,7 +1152,7 @@ async function gerarZip(combo, nomeRaw, aptos, vApto, prazo, promoAtiva, mesesPr
   }
 
   // ── Área invisível clicável sobre o botão "Assista o vídeo" (slide final é 100% imagem, sem texto editável) ──
-  const VIDEO_SLIDE_MAP = { UNO: 24, DUO: 28, TRIPLE: 32, PRIME: 34, ELITE: 42 };
+  const VIDEO_SLIDE_MAP = { UNO: 32, DUO: 28, TRIPLE: 40, PRIME: 42, ELITE: 50 };
   const slideVideoNum = VIDEO_SLIDE_MAP[combo];
   if (slideVideoNum && VIDEO_URLS[combo]) {
     const slideVideoPath = `ppt/slides/slide${slideVideoNum}.xml`;
