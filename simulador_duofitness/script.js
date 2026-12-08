@@ -1063,6 +1063,12 @@ async function gerarZip(combo, nomeRaw, aptos, vApto, prazo, promoAtiva, mesesPr
 // Placeholder de texto único fica sempre vazio agora — os extras viram slides reais
   valores.EQUIP_EXTRA = '';
 
+    // Lista de equipamentos com miniaturas (roda antes de trocar os placeholders)
+  if (catCombo) {
+    const itensLista = itensDaLista(catCombo, equipamentosExtras, CATALOGO.ELITE);
+    await montarListaEquipamentos(zip, EXTRAS_SLIDE_MAP[combo], itensLista);
+  }
+
   const slides = Object.keys(zip.files).filter(
     f => f.startsWith('ppt/slides/slide') && f.endsWith('.xml')
   );
