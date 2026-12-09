@@ -1698,3 +1698,67 @@ html.tema-claro .dre-seta {
   border-color: var(--amarelo);
   color: var(--amarelo);
 }
+
+/* Busca no modal de equipamento extra */
+.extra-busca-sugestoes {
+  margin-top: 6px;
+  max-height: 170px;
+  overflow-y: auto;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 4px;
+}
+.extra-busca-opcao {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  color: var(--texto);
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: background .15s;
+}
+.extra-busca-opcao:hover,
+.extra-busca-opcao.ativa {
+  background: var(--amarelo-dim);
+}
+.extra-busca-combo {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  color: var(--amarelo);
+  background: var(--amarelo-dim);
+  border: 1px solid var(--amarelo-border);
+  border-radius: 5px;
+  padding: 2px 6px;
+  flex-shrink: 0;
+}
+.extra-busca-vazio {
+  padding: 8px 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+html.tema-claro .extra-busca-sugestoes {
+  background: #f5f5f5;
+  border-color: rgba(0,0,0,0.12);
+}
+html.tema-claro .extra-busca-opcao {
+  color: #111111;
+}
+html.tema-claro .extra-busca-opcao:hover,
+html.tema-claro .extra-busca-opcao.ativa {
+  background: rgba(180,130,0,0.12);
+}
+html.tema-claro .extra-busca-combo {
+  color: #7a5e00;
+  background: rgba(180,130,0,0.15);
+  border-color: rgba(180,130,0,0.35);
+}

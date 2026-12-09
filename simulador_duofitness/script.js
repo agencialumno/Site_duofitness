@@ -79,11 +79,11 @@ async function salvarNoStorage(blob, nomeArquivo, tipo = 'PPTX') {
 // ── DADOS DOS COMBOS ──
 // ── DADOS DOS COMBOS ──
 const COMBOS = {
-  UNO:    { parcela: 1832.22, manutencao: 300.00,  container: 2500.00,  totalEquip: 77146.19,  entrada: 3857.30,  numParcelas: 40 },
-  DUO:    { parcela: 3020.45, manutencao: 600.00,  container: 5000.00,  totalEquip: 149432.99, entrada: 7471.64,  numParcelas: 47 },
-  TRIPLE: { parcela: 4533.37, manutencao: 900.00,  container: 7500.00,  totalEquip: 224282.99, entrada: 11214.14, numParcelas: 47 },
-  PRIME:  { parcela: 5574.78, manutencao: 1200.00, container: 10000.00, totalEquip: 275804.99, entrada: 13790.24, numParcelas: 47 },
-  ELITE:  { parcela: 8048.97, manutencao: 1300.00, container: 11000.00, totalEquip: 398211.99, entrada: 19910.60, numParcelas: 47 },
+  UNO:    { parcela: 1922.61, manutencao: 300.00,  container: 2500.00,  totalEquip: 80952.19,  entrada: 4047.61,  numParcelas: 40 },
+  DUO:    { parcela: 3097.38, manutencao: 600.00,  container: 5000.00,  totalEquip: 153238.99, entrada: 7661.95,  numParcelas: 47 },
+  TRIPLE: { parcela: 4610.31, manutencao: 900.00,  container: 7500.00,  totalEquip: 228088.99, entrada: 11404.45, numParcelas: 47 },
+  PRIME:  { parcela: 5651.71, manutencao: 1200.00, container: 10000.00, totalEquip: 279610.99, entrada: 13980.55, numParcelas: 47 },
+  ELITE:  { parcela: 7919.97, manutencao: 1300.00, container: 11000.00, totalEquip: 391829.99, entrada: 19591.50, numParcelas: 47 },
 };
 
 const MARGEM_FRANQUEADO = 0.30;
@@ -202,7 +202,10 @@ const CATALOGO = {
         { curto: "Banco Multi Posições", completo: "Banco Multi Posições Kikos A84", qtd: 2, valorUnit: 2394.00, ph: 'BANCO_MULT' },
       ] },
       { nome: "Pesos Livres", itens: [
-        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 10, valorUnit: 509.40, ph: 'ANILHA' },
+        { curto: "Anilha 2,5kg", completo: "Anilha Rubber Vermelho Kikos 2,5kg", qtd: 5, valorUnit: 145.00, ph: 'A25' },
+        { curto: "Anilha 5kg", completo: "Anilha Rubber Vermelho Kikos 5kg", qtd: 5, valorUnit: 245.00, ph: 'A5' },
+        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 5, valorUnit: 495.00, ph: 'ANILHA' },
+        { curto: "Anilha 20kg", completo: "Anilha Rubber Vermelho Kikos 20kg", qtd: 5, valorUnit: 895.00, ph: 'A20' },
         { curto: "Barra W", completo: "Barra W 1.20m Cromada com Presilha Olímpica Kikos", qtd: 1, valorUnit: 941.40, ph: 'BARRA_W' },
         { curto: "Halter 10kg", completo: "Halter Emborrachado 10kg", qtd: 11, valorUnit: 353.40, ph: 'HALTER' },
       ] },
@@ -241,7 +244,10 @@ const CATALOGO = {
         { curto: "Banco Supino", completo: "Banco Supino Regulável Fechado 0 a 45 Smart Repair", qtd: 1, valorUnit: 7030.80, ph: 'BANCO_SUP' },
       ] },
       { nome: "Pesos Livres", itens: [
-        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 10, valorUnit: 509.40, ph: 'ANILHA' },
+        { curto: "Anilha 2,5kg", completo: "Anilha Rubber Vermelho Kikos 2,5kg", qtd: 5, valorUnit: 145.00, ph: 'A25' },
+        { curto: "Anilha 5kg", completo: "Anilha Rubber Vermelho Kikos 5kg", qtd: 5, valorUnit: 245.00, ph: 'A5' },
+        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 5, valorUnit: 495.00, ph: 'ANILHA' },
+        { curto: "Anilha 20kg", completo: "Anilha Rubber Vermelho Kikos 20kg", qtd: 5, valorUnit: 895.00, ph: 'A20' },
         { curto: "Barra W", completo: "Barra W 1.20m Cromada com Presilha Olímpica Kikos", qtd: 1, valorUnit: 941.40, ph: 'BARRA_W' },
         { curto: "Halter 10kg", completo: "Halter Emborrachado 10kg", qtd: 11, valorUnit: 353.40, ph: 'HALTER' },
       ] },
@@ -284,7 +290,10 @@ const CATALOGO = {
         { curto: "Banco Supino", completo: "Banco Supino Regulável Fechado 0 a 45 Smart Repair", qtd: 1, valorUnit: 7030.80, ph: 'BANCO_SUP' },
       ] },
       { nome: "Pesos Livres", itens: [
-        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 10, valorUnit: 509.40, ph: 'ANILHA' },
+        { curto: "Anilha 2,5kg", completo: "Anilha Rubber Vermelho Kikos 2,5kg", qtd: 5, valorUnit: 145.00, ph: 'A25' },
+        { curto: "Anilha 5kg", completo: "Anilha Rubber Vermelho Kikos 5kg", qtd: 5, valorUnit: 245.00, ph: 'A5' },
+        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 5, valorUnit: 495.00, ph: 'ANILHA' },
+        { curto: "Anilha 20kg", completo: "Anilha Rubber Vermelho Kikos 20kg", qtd: 5, valorUnit: 895.00, ph: 'A20' },
         { curto: "Barra W", completo: "Barra W 1.20m Cromada com Presilha Olímpica Kikos", qtd: 1, valorUnit: 941.40, ph: 'BARRA_W' },
         { curto: "Halter 10kg", completo: "Halter Emborrachado 10kg", qtd: 11, valorUnit: 353.40, ph: 'HALTER' },
       ] },
@@ -329,7 +338,10 @@ const CATALOGO = {
         { curto: "Banco Supino", completo: "Banco Supino Regulável Fechado 0 a 45 Smart Repair", qtd: 1, valorUnit: 7030.80, ph: 'BANCO_SUP' },
       ] },
       { nome: "Pesos Livres", itens: [
-        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 10, valorUnit: 509.40, ph: 'ANILHA' },
+        { curto: "Anilha 2,5kg", completo: "Anilha Rubber Vermelho Kikos 2,5kg", qtd: 5, valorUnit: 145.00, ph: 'A25' },
+        { curto: "Anilha 5kg", completo: "Anilha Rubber Vermelho Kikos 5kg", qtd: 5, valorUnit: 245.00, ph: 'A5' },
+        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 5, valorUnit: 495.00, ph: 'ANILHA' },
+        { curto: "Anilha 20kg", completo: "Anilha Rubber Vermelho Kikos 20kg", qtd: 5, valorUnit: 895.00, ph: 'A20' },
         { curto: "Barra W", completo: "Barra W 1.20m Cromada com Presilha Olímpica Kikos", qtd: 1, valorUnit: 941.40, ph: 'BARRA_W' },
         { curto: "Halter 10kg", completo: "Halter Emborrachado 10kg", qtd: 11, valorUnit: 353.40, ph: 'HALTER' },
       ] },
@@ -379,7 +391,10 @@ const CATALOGO = {
         { curto: "Banco Supino", completo: "Banco Supino Regulável Fechado 0 a 45 Smart Repair", qtd: 1, valorUnit: 7030.80, ph: 'BANCO_SUP' },
       ] },
       { nome: "Pesos Livres", itens: [
-        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 30, valorUnit: 509.40, ph: 'ANILHA' },
+        { curto: "Anilha 2,5kg", completo: "Anilha Rubber Vermelho Kikos 2,5kg", qtd: 5, valorUnit: 145.00, ph: 'A25' },
+        { curto: "Anilha 5kg", completo: "Anilha Rubber Vermelho Kikos 5kg", qtd: 5, valorUnit: 245.00, ph: 'A5' },
+        { curto: "Anilha 10kg", completo: "Anilha Rubber Vermelho Kikos 10kg", qtd: 5, valorUnit: 495.00, ph: 'ANILHA' },
+        { curto: "Anilha 20kg", completo: "Anilha Rubber Vermelho Kikos 20kg", qtd: 5, valorUnit: 895.00, ph: 'A20' },
         { curto: "Barra W", completo: "Barra W 1.20m Cromada com Presilha Olímpica Kikos", qtd: 1, valorUnit: 941.40, ph: 'BARRA_W' },
         { curto: "Halter 10kg", completo: "Halter Emborrachado 10kg", qtd: 11, valorUnit: 353.40, ph: 'HALTER' },
         { curto: "Dumbell 14kg", completo: "Dumbell Rubber Vermelho Kikos 14kg", qtd: 2, valorUnit: 791.40, ph: 'D_14' },
@@ -707,11 +722,102 @@ function fecharEdicaoItem() {
   document.getElementById('edicaoOverlay').classList.remove('aberto');
 }
 
+function normalizarTexto(txt) {
+  return String(txt || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+function selecionarEquipamentoExtra(combo, catIdx, itemIdx, fecharLista = false) {
+  document.getElementById('extraCombo').value = combo;
+  atualizarSelectItemExtra();
+  document.getElementById('extraItem').value = `${catIdx}|${itemIdx}`;
+
+  const sugestoes = document.getElementById('extraBuscaSugestoes');
+  if (fecharLista) {
+    const item = CATALOGO[combo]?.categorias[catIdx]?.itens[itemIdx];
+    const inputBusca = document.getElementById('extraBusca');
+    if (inputBusca && item) inputBusca.value = item.curto;
+    if (sugestoes) sugestoes.style.display = 'none';
+  }
+}
+
+function buscarEquipamentoExtra() {
+  const inputBusca = document.getElementById('extraBusca');
+  const sugestoes = document.getElementById('extraBuscaSugestoes');
+  if (!inputBusca || !sugestoes) return;
+
+  const termo = normalizarTexto(inputBusca.value);
+  if (!termo) {
+    sugestoes.innerHTML = '';
+    sugestoes.style.display = 'none';
+    return;
+  }
+
+  const encontrados = [];
+  const phVistos = new Set();
+
+  Object.keys(CATALOGO).forEach(combo => {
+    CATALOGO[combo].categorias.forEach((cat, catIdx) => {
+      cat.itens.forEach((item, itemIdx) => {
+        const chave = item.ph || item.curto;
+        if (phVistos.has(chave)) return;
+
+        const curtoNorm = normalizarTexto(item.curto);
+        const compNorm  = normalizarTexto(item.completo);
+        const catNorm   = normalizarTexto(cat.nome);
+
+        let prioridade = 0;
+        if (curtoNorm.startsWith(termo)) prioridade = 1;
+        else if (curtoNorm.includes(termo)) prioridade = 2;
+        else if (compNorm.includes(termo)) prioridade = 3;
+        else if (catNorm.includes(termo)) prioridade = 4;
+
+        if (prioridade > 0) {
+          phVistos.add(chave);
+          encontrados.push({ combo, catIdx, itemIdx, item, catNome: cat.nome, prioridade });
+        }
+      });
+    });
+  });
+
+  encontrados.sort((a, b) => a.prioridade - b.prioridade);
+
+  if (encontrados.length === 0) {
+    sugestoes.innerHTML = '<div class="extra-busca-vazio">Nenhum equipamento encontrado.</div>';
+    sugestoes.style.display = 'block';
+    return;
+  }
+
+  // Seleciona automaticamente o melhor resultado (combo + equipamento)
+  const melhor = encontrados[0];
+  selecionarEquipamentoExtra(melhor.combo, melhor.catIdx, melhor.itemIdx, false);
+
+  sugestoes.innerHTML = encontrados.slice(0, 8).map((r, idx) => `
+    <button type="button" class="extra-busca-opcao${idx === 0 ? ' ativa' : ''}"
+      onclick="selecionarEquipamentoExtra('${r.combo}', ${r.catIdx}, ${r.itemIdx}, true)">
+      <span>${r.item.curto}</span>
+      <span class="extra-busca-combo">${r.combo}</span>
+    </button>
+  `).join('');
+  sugestoes.style.display = 'block';
+}
+
 function abrirModalExtra() {
+  const inputBusca = document.getElementById('extraBusca');
+  const sugestoes = document.getElementById('extraBuscaSugestoes');
+  if (inputBusca) inputBusca.value = '';
+  if (sugestoes) {
+    sugestoes.innerHTML = '';
+    sugestoes.style.display = 'none';
+  }
   document.getElementById('extraCombo').value = 'UNO';
   atualizarSelectItemExtra();
   document.getElementById('extraQtd').value = 1;
   document.getElementById('extraOverlay').classList.add('aberto');
+  if (inputBusca) inputBusca.focus();
 }
 
 function fecharModalExtra() {
@@ -831,55 +937,50 @@ function fmtBRL(v) {
 
 const SLIDE_MAP = {
   UNO: {
-    BIKE_KIKOS: 13, ESTACAO_MULT: 14, HALTER: 16, ANILHA: 16, BARRA_W: 17,
-    SUP_BARRA: 18, SUP_HALTER: 18, TRI_SERG: 19, CORDA_SERG: 19, PUX_ROMA: 19,
-    PUX_RETO: 20, PUX_TORNO: 20, STEP_LIGHT: 21, COLCHONETE: 21,
+    ESTEIRA: 20, BIKE_KIKOS: 21, ESTACAO_MULT: 22, BANCO_MULT: 23,
+    HALTER: 24, ANILHA: 24, A25: 25, A5: 25, A20: 25, BARRA_W: 26,
+    SUP_BARRA: 27, SUP_HALTER: 27, TRI_SERG: 28, CORDA_SERG: 28, PUX_ROMA: 28,
+    PUX_RETO: 29, PUX_TORNO: 29, STEP_LIGHT: 30, COLCHONETE: 30,
   },
   DUO: {
-    ESTEIRA: 12, BIKE_KIKOS: 13, BIKE_SPI: 14, CROSS_SMITH: 15, AD_ABD: 16, EX_FLX: 17,
-    BANCO_MULT: 18, BANCO_SUP: 19, HALTER: 20, ANILHA: 20, BARRA_W: 21,
-    SUP_HALTER: 22, SUP_BARRA: 22, TRI_SERG: 23, CORDA_SERG: 23, PUX_ROMA: 23,
-    PUX_RETO: 24, PUX_TORNO: 24, COLCHONETE: 25, STEP_LIGHT: 25,
+    ESTEIRA: 20, BIKE_KIKOS: 21, BIKE_SPI: 22, CROSS_SMITH: 23, AD_ABD: 24, EX_FLX: 25,
+    BANCO_MULT: 26, BANCO_SUP: 27, HALTER: 28, ANILHA: 28, A25: 29, A5: 29, A20: 29,
+    BARRA_W: 30, SUP_HALTER: 31, SUP_BARRA: 31, TRI_SERG: 32, CORDA_SERG: 32, PUX_ROMA: 32,
+    PUX_RETO: 33, PUX_TORNO: 33, COLCHONETE: 34, STEP_LIGHT: 34,
   },
   TRIPLE: {
-    ESTEIRA: 12, BIKE_KIKOS: 13, BIKE_SPI: 14, ELIPTICO: 15, CROSS_SMITH: 16, LEG_PRESS: 17,
-    PEIT_DORS: 18, AD_ABD: 19, EX_FLX: 20, PULLEY: 21, BANCO_MULT: 22, BANCO_SUP: 23,
-    HALTER: 24, ANILHA: 24, BARRA_W: 25, SUP_HALTER: 26, SUP_BARRA: 26,
-    PUX_ROMA: 27, CORDA_SERG: 27, TRI_SERG: 27, PUX_RETO: 28, PUX_TORNO: 28,
-    COLCHONETE: 29, STEP_LIGHT: 29,
+    ESTEIRA: 20, BIKE_KIKOS: 21, BIKE_SPI: 22, ELIPTICO: 23, CROSS_SMITH: 24, LEG_PRESS: 25,
+    PEIT_DORS: 26, AD_ABD: 27, EX_FLX: 28, PULLEY: 29, BANCO_MULT: 30, BANCO_SUP: 31,
+    HALTER: 32, ANILHA: 32, A25: 33, A5: 33, A20: 33, BARRA_W: 34, SUP_HALTER: 35, SUP_BARRA: 35,
+    PUX_ROMA: 36, CORDA_SERG: 36, TRI_SERG: 36, PUX_RETO: 37, PUX_TORNO: 37,
+    COLCHONETE: 38, STEP_LIGHT: 38,
   },
   PRIME: {
-    ESTEIRA: 12, BIKE_KIKOS: 13, BIKE_SPI: 14, ELIPTICO: 15, CROSS_ANG: 16, CROSS_SMITH: 17,
-    G_MAX: 18, LEG_PRESS: 19, PEIT_DORS: 20, AD_ABD: 21, EX_FLX: 22, PULLEY: 23,
-    BANCO_MULT: 24, BANCO_SUP: 25, HALTER: 26, ANILHA: 26, BARRA_W: 27,
-    SUP_BARRA: 28, SUP_HALTER: 28, TRI_SERG: 29, CORDA_SERG: 29, PUX_ROMA: 29,
-    PUX_RETO: 30, PUX_TORNO: 30, COLCHONETE: 31, STEP_LIGHT: 31,
+    ESTEIRA: 20, BIKE_KIKOS: 21, BIKE_SPI: 22, ELIPTICO: 23, CROSS_ANG: 24, CROSS_SMITH: 25,
+    G_MAX: 26, LEG_PRESS: 27, PEIT_DORS: 28, AD_ABD: 29, EX_FLX: 30, PULLEY: 31,
+    BANCO_MULT: 32, BANCO_SUP: 33, HALTER: 34, ANILHA: 34, A25: 35, A5: 35, A20: 35,
+    BARRA_W: 36, SUP_BARRA: 37, SUP_HALTER: 37, TRI_SERG: 38, CORDA_SERG: 38, PUX_ROMA: 38,
+    PUX_RETO: 39, PUX_TORNO: 39, COLCHONETE: 40, STEP_LIGHT: 40,
   },
   ELITE: {
-    ESTEIRA: 12, BIKE_ERGO: 13, BIKE_KIKOS: 14, BIKE_SPI: 15, ELIPTICO: 16, ESCADA: 17,
-    CROSS_ANG: 18, CROSS_SMITH: 19, ELEVACAO: 20, G_MAX: 21, LEG_PRESS: 22, PEIT_DORS: 23,
-    DESENV: 24, PUXADA_ALTA: 25, AD_ABD: 26, EX_FLX: 27, PULLEY: 28, BANCO_MULT: 29,
-    BANCO_SUP: 30, HALTER: 31, ANILHA: 31, D_14: 32, D_18: 32, D_22: 32,
-    D_26: 33, D_30: 33, BARRA_W: 34, SUP_HALTER: 35, SUP_BARRA: 35, RACK_DUMBELL: 36,
-    PUX_ROMA: 37, CORDA_SERG: 37, TRI_SERG: 37, PUX_RETO: 38, PUX_TORNO: 38,
-    COLCHONETE: 39, STEP_LIGHT: 39, CADEIRA: 40,
+    ESTEIRA: 20, BIKE_ERGO: 21, BIKE_KIKOS: 22, BIKE_SPI: 23, ELIPTICO: 24, ESCADA: 25,
+    CROSS_ANG: 26, CROSS_SMITH: 27, ELEVACAO: 28, G_MAX: 29, LEG_PRESS: 30, PEIT_DORS: 31,
+    DESENV: 32, PUXADA_ALTA: 33, AD_ABD: 34, EX_FLX: 35, PULLEY: 36, BANCO_MULT: 37,
+    BANCO_SUP: 38, HALTER: 39, ANILHA: 39, A25: 40, A5: 40, A20: 40,
+    D_14: 41, D_18: 41, D_22: 41, D_26: 42, D_30: 42, BARRA_W: 43,
+    SUP_HALTER: 44, SUP_BARRA: 44, RACK_DUMBELL: 45,
+    PUX_ROMA: 46, CORDA_SERG: 46, TRI_SERG: 46, PUX_RETO: 47, PUX_TORNO: 47,
+    COLCHONETE: 48, STEP_LIGHT: 48, CADEIRA: 49,
   },
 };
 
 const EXTRAS_SLIDE_MAP = {
-  UNO: 22,
-  DUO: 26,
-  TRIPLE: 30,
-  PRIME: 32,
-  ELITE: 41,
+  UNO: 31,
+  DUO: 35,
+  TRIPLE: 39,
+  PRIME: 41,
+  ELITE: 50,
 };
-
-// templates novos: +8 slides no início (DUO ainda no padrão antigo até atualizar o template)
-const OFFSET_SLIDES = { UNO: 8, DUO: 0, TRIPLE: 8, PRIME: 8, ELITE: 8 };
-Object.keys(SLIDE_MAP).forEach(c =>
-  Object.keys(SLIDE_MAP[c]).forEach(k => { SLIDE_MAP[c][k] += OFFSET_SLIDES[c]; })
-);
-Object.keys(EXTRAS_SLIDE_MAP).forEach(c => { EXTRAS_SLIDE_MAP[c] += OFFSET_SLIDES[c]; });
 
 const VIDEO_URLS = {
   UNO:    'https://youtu.be/sQur_pF8gF8',
@@ -1161,7 +1262,7 @@ async function gerarZip(combo, nomeRaw, aptos, vApto, prazo, promoAtiva, mesesPr
   }
 
   // ── Área invisível clicável sobre o botão "Assista o vídeo" (slide final é 100% imagem, sem texto editável) ──
-  const VIDEO_SLIDE_MAP = { UNO: 32, DUO: 28, TRIPLE: 40, PRIME: 42, ELITE: 51 };
+  const VIDEO_SLIDE_MAP = { UNO: 33, DUO: 37, TRIPLE: 41, PRIME: 43, ELITE: 52 };
   const slideVideoNum = VIDEO_SLIDE_MAP[combo];
   if (slideVideoNum && VIDEO_URLS[combo]) {
     const slideVideoPath = `ppt/slides/slide${slideVideoNum}.xml`;
@@ -1849,6 +1950,8 @@ window.atualizarPreviewValorEdicao = atualizarPreviewValorEdicao;
 window.abrirModalExtra = abrirModalExtra;
 window.fecharModalExtra = fecharModalExtra;
 window.atualizarSelectItemExtra = atualizarSelectItemExtra;
+window.buscarEquipamentoExtra = buscarEquipamentoExtra;
+window.selecionarEquipamentoExtra = selecionarEquipamentoExtra;
 window.confirmarExtra = confirmarExtra;
 window.removerExtra = removerExtra;
 window.renderizarExtras = renderizarExtras;

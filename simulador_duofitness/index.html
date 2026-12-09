@@ -268,6 +268,12 @@
     <div class="modal-titulo-combo" style="font-size: 18px;">Adicionar equipamento</div>
     <div class="modal-subtitulo" style="margin-bottom: 16px;">Escolha o combo, o equipamento e a quantidade</div>
 
+    <div class="campo" style="margin-bottom:10px;">
+      <label for="extraBusca">Pesquisar equipamento</label>
+      <input type="text" id="extraBusca" placeholder="Digite o nome do equipamento..." oninput="buscarEquipamentoExtra()" autocomplete="off">
+      <div class="extra-busca-sugestoes" id="extraBuscaSugestoes" style="display:none;"></div>
+    </div>
+
     <div class="campo">
       <label for="extraCombo">Combo de origem</label>
       <select id="extraCombo" onchange="atualizarSelectItemExtra()">

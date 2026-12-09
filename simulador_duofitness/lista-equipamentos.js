@@ -18,6 +18,7 @@
   };
 
   const cacheMini = {};
+  const MINI_ALIAS = { a25: 'anilha', a5: 'anilha', a20: 'anilha' };
 
   function dimensoesPng(u8) {
     const v = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
@@ -25,7 +26,8 @@
   }
 
   async function baixarMini(ph) {
-    const chave = ph.toLowerCase();
+    const phLower = ph.toLowerCase();
+    const chave = MINI_ALIAS[phLower] || phLower;
     if (chave in cacheMini) return cacheMini[chave];
     let r = null;
     try {
