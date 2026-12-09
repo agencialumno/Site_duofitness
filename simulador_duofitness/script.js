@@ -83,7 +83,7 @@ const COMBOS = {
   DUO:    { parcela: 3020.45, manutencao: 600.00,  container: 5000.00,  totalEquip: 149432.99, entrada: 7471.64,  numParcelas: 47 },
   TRIPLE: { parcela: 4533.37, manutencao: 900.00,  container: 7500.00,  totalEquip: 224282.99, entrada: 11214.14, numParcelas: 47 },
   PRIME:  { parcela: 5574.78, manutencao: 1200.00, container: 10000.00, totalEquip: 275804.99, entrada: 13790.24, numParcelas: 47 },
-  ELITE:  { parcela: 7862.54, manutencao: 1300.00, container: 11000.00, totalEquip: 389216.99, entrada: 19449.44, numParcelas: 47 },
+  ELITE:  { parcela: 8048.97, manutencao: 1300.00, container: 11000.00, totalEquip: 398211.99, entrada: 19910.60, numParcelas: 47 },
 };
 
 const MARGEM_FRANQUEADO = 0.30;
@@ -403,6 +403,9 @@ const CATALOGO = {
       { nome: "Acessórios", itens: [
         { curto: "Step Light", completo: "Step Light Kikos", qtd: 2, valorUnit: 239.40, ph: 'STEP_LIGHT' },
         { curto: "Colchonete", completo: "Colchonete Emborrachado Pequeno", qtd: 2, valorUnit: 213.00, ph: 'COLCHONETE' },
+      ] },
+      { nome: "Bem-estar", itens: [
+        { curto: "Cadeira de Massagem", completo: "Cadeira de Massagem", qtd: 1, valorUnit: 8995.00, ph: 'CADEIRA' },
       ] },
     ]
   },
@@ -859,7 +862,7 @@ const SLIDE_MAP = {
     BANCO_SUP: 30, HALTER: 31, ANILHA: 31, D_14: 32, D_18: 32, D_22: 32,
     D_26: 33, D_30: 33, BARRA_W: 34, SUP_HALTER: 35, SUP_BARRA: 35, RACK_DUMBELL: 36,
     PUX_ROMA: 37, CORDA_SERG: 37, TRI_SERG: 37, PUX_RETO: 38, PUX_TORNO: 38,
-    COLCHONETE: 39, STEP_LIGHT: 39,
+    COLCHONETE: 39, STEP_LIGHT: 39, CADEIRA: 40,
   },
 };
 
@@ -868,7 +871,7 @@ const EXTRAS_SLIDE_MAP = {
   DUO: 26,
   TRIPLE: 30,
   PRIME: 32,
-  ELITE: 40,
+  ELITE: 41,
 };
 
 // templates novos: +8 slides no início (DUO ainda no padrão antigo até atualizar o template)
@@ -1158,7 +1161,7 @@ async function gerarZip(combo, nomeRaw, aptos, vApto, prazo, promoAtiva, mesesPr
   }
 
   // ── Área invisível clicável sobre o botão "Assista o vídeo" (slide final é 100% imagem, sem texto editável) ──
-  const VIDEO_SLIDE_MAP = { UNO: 32, DUO: 28, TRIPLE: 40, PRIME: 42, ELITE: 50 };
+  const VIDEO_SLIDE_MAP = { UNO: 32, DUO: 28, TRIPLE: 40, PRIME: 42, ELITE: 51 };
   const slideVideoNum = VIDEO_SLIDE_MAP[combo];
   if (slideVideoNum && VIDEO_URLS[combo]) {
     const slideVideoPath = `ppt/slides/slide${slideVideoNum}.xml`;
